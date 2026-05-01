@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { SubscriptionProvider } from "./context/SubscriptionContext";
 import ErrorBoundary from "./components/ErrorBoundary";
 import Navbar from "./components/Navbar";
+import "./styles/style.css";
 
 // Lazy-loaded pages — performance optimization
 const Dashboard = lazy(() => import("./pages/Dashboard"));
